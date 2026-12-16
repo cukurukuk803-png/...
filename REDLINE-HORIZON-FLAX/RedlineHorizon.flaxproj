@@ -1,0 +1,13 @@
+{
+  "Name": "REDLINE HORIZON",
+  "Version": "1.0",
+  "GameTarget": "GameTarget",
+  "EditorTarget": "GameEditorTarget",
+  "References": [
+    {
+      "Name": "$(EnginePath)/Flax.flaxproj"
+    }
+  ],
+  "DefaultScene": "13388e0ef9c34d528f971bf0a3cb82dc",
+  "MinEngineVersion": "1.13.7014"
+}

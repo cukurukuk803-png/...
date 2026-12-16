@@ -1,0 +1,57 @@
+/workspace/.../REDLINE-HORIZON-FLAX/Source/Game/Core/Drive.cs(13,17): warning CS0649: Field 'Drive.Lights' is never assigned to, and will always have its default value false [/tmp/horizon/Tests/Checks.csproj]
+PASS  launch 104.1 km/h
+PASS  8th 310.6 km/h
+PASS  braking
+PASS  reverse
+PASS  manual hold
+PASS  shift
+PASS  speed sensitive steering
+PASS  drift and score
+PASS  rain grip
+PASS  gravel grip
+PASS  wall impulse
+PASS  survey
+PASS  Azure Coast
+PASS  Nova City
+PASS  Redwood Ridge
+PASS  Silver Canyon
+PASS  Port Zenith
+PASS  Morrow Valley
+PASS  Pinewood Forest
+PASS  Coastline Run
+PASS  miss and recover
+PASS  Pacific Rush
+PASS  miss and recover
+PASS  Summit Ascent
+PASS  miss and recover
+PASS  North Loop
+PASS  miss and recover
+PASS  Hills range 7.0–175.9 m
+PASS  Hills spawn 0 driving
+PASS  Hills spawn 1 driving
+PASS  Hills spawn 2 driving
+PASS  Valley range 38.6–779.5 m
+PASS  Valley spawn 0 driving
+PASS  Valley spawn 1 driving
+PASS  Valley spawn 2 driving
+PASS  Drift range 35.6–82.0 m
+PASS  Drift spawn 0 driving
+PASS  Drift spawn 1 driving
+PASS  Drift spawn 2 driving
+PASS  traffic population
+PASS  isolated Valley
+PASS  return to Valley
+PASS  isolated Drift
+PASS  return to Drift
+PASS  isolated Hills
+PASS  return to Hills
+PASS  start lock 0
+PASS  trial gates 0
+PASS  start lock 1
+PASS  trial gates 1
+PASS  start lock 2
+PASS  trial gates 2
+PASS  start lock 3
+PASS  trial gates 3
+PASS  bridge support above ground 151
+55 checks. Peak test process RSS 44.0 MiB.

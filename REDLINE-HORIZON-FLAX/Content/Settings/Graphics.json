@@ -1,0 +1,12 @@
+{
+  "ID": "dd7caa9b93a243f79a1a4e459f75f28b",
+  "TypeName": "FlaxEditor.Content.Settings.GraphicsSettings",
+  "EngineBuild": 7014,
+  "Data": {
+    "UseVSync": true,
+    "AAQuality": 1,
+    "ShadowsQuality": 1,
+    "SSRQuality": 1,
+    "SSAOQuality": 1
+  }
+}

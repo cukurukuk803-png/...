@@ -1,0 +1,42 @@
+{
+  "ID": "304b54a15f6d4d62949e96415cdc87b0",
+  "TypeName": "FlaxEngine.Prefab",
+  "EngineBuild": 7014,
+  "Data": [
+    {
+      "ID": "92eb6e801e2f4cc89108ee78d5c738f4",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Vanta R1"
+    },
+    {
+      "ID": "c32810eb610f4e9bbe0c5bf4122deae4",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Chassis",
+      "ParentID": "92eb6e801e2f4cc89108ee78d5c738f4"
+    },
+    {
+      "ID": "f8cbdf35fb3442a6b416956e1fc01625",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Hub_FL",
+      "ParentID": "92eb6e801e2f4cc89108ee78d5c738f4"
+    },
+    {
+      "ID": "e3a2e7599b8f4ba5822210d3bcef38d8",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Hub_FR",
+      "ParentID": "92eb6e801e2f4cc89108ee78d5c738f4"
+    },
+    {
+      "ID": "5d3efecce6cd4646816578660760da74",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Hub_RL",
+      "ParentID": "92eb6e801e2f4cc89108ee78d5c738f4"
+    },
+    {
+      "ID": "016529ffc5204144a4bf5934671c6ad1",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Hub_RR",
+      "ParentID": "92eb6e801e2f4cc89108ee78d5c738f4"
+    }
+  ]
+}

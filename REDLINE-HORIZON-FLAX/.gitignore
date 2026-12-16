@@ -1,0 +1,15 @@
+/Binaries/
+/Cache/
+/Logs/
+/Output/
+/Screenshots/
+*.HotReload.*
+Source/*.Gen.*
+/Source/obj/
+*.sln*
+/*.csproj
+/Source/*.csproj
+**/bin/
+**/obj/
+.vscode/
+.idea/

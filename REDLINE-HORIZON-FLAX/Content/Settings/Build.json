@@ -1,0 +1,11 @@
+{
+  "ID": "a81f2f2db309457988487c8d13231f90",
+  "TypeName": "FlaxEditor.Content.Settings.BuildSettings",
+  "EngineBuild": 7014,
+  "Data": {
+    "AdditionalAssetFolders": [
+      "Content/Imported",
+      "Content/Prefabs"
+    ]
+  }
+}

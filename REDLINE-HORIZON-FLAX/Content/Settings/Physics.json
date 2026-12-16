@@ -1,0 +1,8 @@
+{
+  "ID": "465177d2d18c49d58597ca7d4c27596d",
+  "TypeName": "FlaxEditor.Content.Settings.PhysicsSettings",
+  "EngineBuild": 7014,
+  "Data": {
+    "SupportCookingAtRuntime": true
+  }
+}

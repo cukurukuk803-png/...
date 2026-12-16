@@ -1,0 +1,21 @@
+{
+  "ID": "ddbe0585f6b8410aa3534145705d7097",
+  "TypeName": "FlaxEditor.Content.Settings.GameSettings",
+  "EngineBuild": 7014,
+  "Data": {
+    "ProductName": "REDLINE HORIZON",
+    "CompanyName": "Redline",
+    "FirstScene": "13388e0ef9c34d528f971bf0a3cb82dc",
+    "Physics": "465177d2d18c49d58597ca7d4c27596d",
+    "Graphics": "dd7caa9b93a243f79a1a4e459f75f28b",
+    "GameCooking": "a81f2f2db309457988487c8d13231f90",
+    "Time": "ba76c6d6ee364d5aad56c4524e853142",
+    "Audio": "fb13c27f47bb4c6097f7c546828d75db",
+    "LayersAndTags": "5651abc68f2f4e86965b7751d48022a3",
+    "Input": "3cf0277706a74ebdb2cf676e917d6336",
+    "Network": "18f83a5c079a4d0bba6662d40754ab14",
+    "Navigation": "98ffea9ea47d44e788c8b1ec81f97a98",
+    "Localization": "17017db1e8444371a18a3f52602fcd63",
+    "Streaming": "9ba6e1c87ed344cda1f7fb9843306fb5"
+  }
+}

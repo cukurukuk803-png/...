@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <DefineConstants Condition="'$(CheckEditor)'!='false'">FLAX_EDITOR</DefineConstants>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>Game.CSharp</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Source/Game/**/*.cs" Exclude="../Source/Game/**/*.Build.cs" />
+    <Reference Include="FlaxEngine.CSharp" HintPath="$(FlaxApi)" Private="false"/>
+  </ItemGroup>
+</Project>

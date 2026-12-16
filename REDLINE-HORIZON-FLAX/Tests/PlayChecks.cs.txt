@@ -1,0 +1,81 @@
+// Opt-in editor integration test. Copy into a disposable checkout as Source/Game/PlayChecks.cs.
+// The partial method is erased by the compiler in ordinary builds.
+using System;
+using FlaxEngine;
+namespace Redline;
+public sealed partial class Horizon
+{
+    private int testStep,frames;
+    private readonly float[] distances=new float[6];
+    private void AssertTest(bool result,string check)
+    {
+        if(!result) throw new InvalidOperationException("Smoke failure "+check);
+        Debug.Log("TEST PASS "+check);
+    }
+    partial void PlayChecks()
+    {
+        if(!Ready) return;
+        if(++frames<4) return;
+        frames=0;
+        if(testStep<=3)
+        {
+            var id=(Map)testStep;
+            AssertTest(Game.World.Id==id && (id==Map.Horizon || Game.Drivers.Length==0),"map "+id);
+            var p=Game.Car.P;
+            var start=Space.Point(p)+Vector3.Up*1000;
+            bool hit=Physics.RayCast(start,Vector3.Down,out RayCastHit result,2000,2,false);
+            AssertTest(hit && MathF.Abs(result.Distance-1000)<65,"native heightfield "+id+" at "+result.Distance);
+            AssertTest(Game.Car.Speed>0 || testStep==0,"spawn speed "+Game.Car.Speed);
+            Game.Reset(true);
+            AssertTest(Game.Car.P.Distance(Game.Origin)<.01f && Game.Car.Speed==0,"reset "+id);
+            scene.Quality(testStep);
+            Settings.Quality=testStep;
+            AssertTest((int)Graphics.ShadowsQuality==testStep && (int)Graphics.AAQuality==testStep,"quality "+testStep);
+            testStep++;
+            if(testStep<=3)
+            {
+                Open(Page.Home);
+                Pick(3); Pick(testStep-1); Pick(1);
+                Game.Car.V=8;
+            }
+            else { Open(Page.Home); Pick(1); Pick(1); }
+            return;
+        }
+        if(testStep>=7)
+        {
+            int mode=testStep-7;
+            distances[mode]=(Camera.MainCamera.Position-Space.Point(Game.Car.P)).Length;
+            AssertTest(float.IsFinite(distances[mode]) && distances[mode]>50,"camera "+mode+" range "+distances[mode]);
+        }
+        if(testStep==4)
+        {
+            AssertTest(Game.Event is {Index:1,Grid.Length:7} && pool.Count>=7,"Pacific Rush grid");
+            Open(Page.Home); Pick(2); Pick(3);
+        }
+        else if(testStep==5)
+        {
+            AssertTest(Game.Event is {Index:3,Grid.Length:0},"North Loop solo");
+            Open(Page.Home); Pick(4); int paint=Settings.Paint,rims=Settings.Rims;
+            Pick(0); Pick(1);
+            AssertTest(Settings.Paint!=paint && Settings.Rims!=rims,"garage state");
+            Back(); Pick(5); Pick(1); Pick(3); Back();
+            Settings.Hour=23; Settings.Weather=2;
+            Enter(Map.Horizon,0);
+        }
+        else if(testStep<12)
+        {
+            AssertTest(scene.Night && Settings.Wet==1,"night and rain "+testStep);
+            Settings.Camera=testStep-6;
+            scene.Cut=true;
+        }
+        else
+        {
+            AssertTest(distances[1]>distances[0] && distances[2]>distances[3] && distances[3]>distances[4],"camera offsets");
+            AssertTest(Camera.MainCamera!=null && Camera.MainCamera.FieldOfView>10,"camera");
+            Debug.Log("REDLINE SMOKE COMPLETE");
+            FlaxEditor.Editor.Instance.PlayModeEnd += () => Scripting.InvokeOnUpdate(() => Engine.RequestExit());
+            Engine.RequestExit();
+        }
+        testStep++;
+    }
+}

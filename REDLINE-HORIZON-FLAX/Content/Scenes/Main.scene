@@ -1,0 +1,24 @@
+{
+  "ID": "13388e0ef9c34d528f971bf0a3cb82dc",
+  "TypeName": "FlaxEngine.SceneAsset",
+  "EngineBuild": 7014,
+  "Data": [
+    {
+      "ID": "13388e0ef9c34d528f971bf0a3cb82dc",
+      "TypeName": "FlaxEngine.Scene",
+      "Name": "Main"
+    },
+    {
+      "ID": "6fd9bfd1fda44227b20ad68098be424e",
+      "TypeName": "FlaxEngine.EmptyActor",
+      "Name": "Horizon",
+      "ParentID": "13388e0ef9c34d528f971bf0a3cb82dc"
+    },
+    {
+      "ID": "418ca0c0e62b437a94099aa5724b4840",
+      "ParentID": "6fd9bfd1fda44227b20ad68098be424e",
+      "TypeName": "Redline.Horizon",
+      "V": {}
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+[ 00:01:07.234 ]: [Info] TEST PASS map Horizon
+[ 00:01:07.234 ]: [Info] TEST PASS native heightfield Horizon at 1022.3711
+[ 00:01:07.235 ]: [Info] TEST PASS spawn speed 0
+[ 00:01:07.236 ]: [Info] TEST PASS reset Horizon
+[ 00:01:07.236 ]: [Info] TEST PASS quality 0
+[ 00:01:10.034 ]: [Info] TEST PASS map Hills
+[ 00:01:10.035 ]: [Info] TEST PASS native heightfield Hills at 999.94336
+[ 00:01:10.036 ]: [Info] TEST PASS spawn speed 27.383606
+[ 00:01:10.036 ]: [Info] TEST PASS reset Hills
+[ 00:01:10.036 ]: [Info] TEST PASS quality 1
+[ 00:01:13.182 ]: [Info] TEST PASS map Valley
+[ 00:01:13.182 ]: [Info] TEST PASS native heightfield Valley at 1000.188
+[ 00:01:13.182 ]: [Info] TEST PASS spawn speed 26.575338
+[ 00:01:13.182 ]: [Info] TEST PASS reset Valley
+[ 00:01:13.182 ]: [Info] TEST PASS quality 2
+[ 00:01:19.388 ]: [Info] TEST PASS map Drift
+[ 00:01:19.389 ]: [Info] TEST PASS native heightfield Drift at 1000.11597
+[ 00:01:19.389 ]: [Info] TEST PASS spawn speed 26.720993
+[ 00:01:19.389 ]: [Info] TEST PASS reset Drift
+[ 00:01:19.389 ]: [Info] TEST PASS quality 3
+[ 00:01:28.772 ]: [Info] TEST PASS Pacific Rush grid
+[ 00:01:37.446 ]: [Info] TEST PASS North Loop solo
+[ 00:01:37.451 ]: [Info] TEST PASS garage state
+[ 00:01:47.220 ]: [Info] TEST PASS night and rain 6
+[ 00:01:50.975 ]: [Info] TEST PASS camera 0 range 666.13995
+[ 00:01:50.975 ]: [Info] TEST PASS night and rain 7
+[ 00:01:54.400 ]: [Info] TEST PASS camera 1 range 905.7918
+[ 00:01:54.400 ]: [Info] TEST PASS night and rain 8
+[ 00:01:58.422 ]: [Info] TEST PASS camera 2 range 250.05963
+[ 00:01:58.422 ]: [Info] TEST PASS night and rain 9
+[ 00:02:04.597 ]: [Info] TEST PASS camera 3 range 135.80151
+[ 00:02:04.597 ]: [Info] TEST PASS night and rain 10
+[ 00:02:11.354 ]: [Info] TEST PASS camera 4 range 112.9207
+[ 00:02:11.355 ]: [Info] TEST PASS night and rain 11
+[ 00:02:15.483 ]: [Info] TEST PASS camera 5 range 688.6696
+[ 00:02:15.484 ]: [Info] TEST PASS camera offsets
+[ 00:02:15.484 ]: [Info] TEST PASS camera
+[ 00:02:15.484 ]: [Info] REDLINE SMOKE COMPLETE
+VmHWM:	 2358408 kB

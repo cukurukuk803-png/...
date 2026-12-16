@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Source/Game/World/*.cs;../Source/Game/Vehicles/*.cs;../Source/Game/Racing/*.cs;../Source/Game/Core/Numeric.cs;../Source/Game/Core/Drive.cs" />
+  </ItemGroup>
+</Project>
